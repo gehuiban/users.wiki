@@ -1,6 +1,6 @@
 # Requirements
 
-1. Use Fi1rebase as your REST API and database. http://firebase.io/
+1. Use Firebase as your REST API and database. http://firebase.io/
 2. You will need to create a list view of profiles.
 3. Each profile should have the following information: 
     * An unique integer ID
